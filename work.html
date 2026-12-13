@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xavier | My Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Xavier's Portfolio</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">About Me</a>
+      <a class="active" href="work.html">My Work</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-heading">
+      <p class="eyebrow">Semester Projects</p>
+      <h1>My Work</h1>
+      <p>Here are a few projects that combine creative experimentation, music, and data.</p>
+    </section>
+
+    <section class="project-card" aria-labelledby="generative-art-title">
+      <div class="project-copy">
+        <p class="eyebrow">Project 1</p>
+        <h2 id="generative-art-title">Generative Art — p5.js Sketch</h2>
+        <p>
+          This project was made with p5.js, a JavaScript library for creating
+          interactive and generative visuals. Experimenting with code in a
+          visual format helped me see how programming can be used as a creative tool.
+        </p>
+        <a class="text-link" href="https://editor.p5js.org/xdubois/sketches/d60GXMsmP" target="_blank" rel="noopener noreferrer">Open the p5.js project in a new tab</a>
+      </div>
+      <div class="embed-wrap">
+        <iframe
+          src="https://editor.p5js.org/xdubois/sketches/d60GXMsmP/embed"
+          title="Interactive p5.js generative art sketch"
+          loading="lazy"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="project-card" aria-labelledby="strudel-title">
+      <div class="project-copy">
+        <p class="eyebrow">Project 2</p>
+        <h2 id="strudel-title">Strudel Song</h2>
+        <p>
+          This song was created with Strudel using code to arrange percussion,
+          bass, and melody. I experimented with layering different sounds and
+          using patterns to build a repeating musical composition.
+        </p>
+        <a class="text-link" href="https://strudel.cc/#c2FtcGxlcyAoJ2dpdGh1Yjp0aWRhbGN5Y2xlcy9EaXJ0LVNhbXBsZXMnKQoKY2hhbnQ6CnNvdW5kICgia295OjAiKQouZ2FpbiAoIjMuMCIpCgpkcnVtbGluZToKc291bmQgKCI5MDAwX2JkKjIgPDkwMDBfaHQqMiA5MDAwX2x0KjI+IDkwMDBfYmQiKQoKa2VlZjoKc291bmQgKCJnbV9meF9yYWluOjEiKQoKYmFzczoKIHNvdW5kICgianVuZ2Jhc3M6MTUiKQouZ2FpbiAoIjAuMyIpCgpraWNrOgpzb3VuZCAoImZlZWw6MCo0IikKCm1lbG9keToKbm90ZSgiMyAxIDIgMCIuYWRkKCI8WzAsNF0gWzMsNl0gWzIsNF0+IikpLnNjYWxlICgiQTptYWpvciIpCi5zbG93ICgiMiIpCi5nYWluICgiMi41Iik=" target="_blank" rel="noopener noreferrer">Open the Strudel song in a new tab</a>
+      </div>
+      <div class="embed-wrap strudel-frame">
+        <iframe
+          src="https://strudel.cc/#c2FtcGxlcyAoJ2dpdGh1Yjp0aWRhbGN5Y2xlcy9EaXJ0LVNhbXBsZXMnKQoKY2hhbnQ6CnNvdW5kICgia295OjAiKQouZ2FpbiAoIjMuMCIpCgpkcnVtbGluZToKc291bmQgKCI5MDAwX2JkKjIgPDkwMDBfaHQqMiA5MDAwX2x0KjI+IDkwMDBfYmQiKQoKa2VlZjoKc291bmQgKCJnbV9meF9yYWluOjEiKQoKYmFzczoKIHNvdW5kICgianVuZ2Jhc3M6MTUiKQouZ2FpbiAoIjAuMyIpCgpraWNrOgpzb3VuZCAoImZlZWw6MCo0IikKCm1lbG9keToKbm90ZSgiMyAxIDIgMCIuYWRkKCI8WzAsNF0gWzMsNl0gWzIsNF0+IikpLnNjYWxlICgiQTptYWpvciIpCi5zbG93ICgiMiIpCi5nYWluICgiMi41Iik="
+          title="Strudel song player and editor"
+          loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <p class="eyebrow">Data Visualization</p>
+      <h2>Adventure Time: R Visualizations</h2>
+      <p>These three graphs explore episode ratings and words used in episode descriptions.</p>
+    </section>
+
+    <section class="visual-grid">
+      <article class="visual-card">
+        <img src="images/adventure-time-rating-distribution.webp"
+             alt="Histogram showing the distribution of Adventure Time episode scores from about 5 to 10. Most episodes are rated between 6.5 and 8.5, with the tallest group around 7.5 to 8."
+             loading="lazy">
+        <div class="visual-copy">
+          <h3>1. Distribution of Episode Ratings</h3>
+          <p>This histogram groups episodes by their scores. Most ratings cluster around the 7-to-8 range, which makes it easy to see the typical score and how uncommon very low or very high ratings are.</p>
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <img src="images/adventure-time-ratings-over-time.webp"
+             alt="Red line graph showing Adventure Time episode scores across episode numbers. Ratings vary over the series, mostly between 7 and 9, with some peaks at 10 and some lower points."
+             loading="lazy">
+        <div class="visual-copy">
+          <h3>2. Episode Ratings Over Time</h3>
+          <p>This line graph follows episode scores in episode-number order. It shows that ratings change from episode to episode rather than staying constant, and it lets viewers spot especially high- and low-rated episodes.</p>
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <img src="images/character-description-word-counts.webp"
+             alt="Bar chart comparing word counts for four terms in episode descriptions: Finn about 125, Jake 100, Candy 12, and Lich 4."
+             loading="lazy">
+        <div class="visual-copy">
+          <h3>3. Words in Episode Descriptions</h3>
+          <p>This bar chart compares how often four selected words appear in the descriptions. Finn and Jake appear much more often than Candy and Lich, showing how a simple word count can reveal differences in the language used to describe episodes.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="reflection-card">
+      <p class="eyebrow">Looking Back</p>
+      <h2>Reflection</h2>
+      <p>
+        One connection between these projects is that they all use technology
+        to create or communicate something. The p5.js and Strudel projects
+        showed me how code can produce creative visuals and music, while the
+        R graphs showed me how code can organize information and make patterns
+        easier to understand. This semester helped me become more comfortable
+        experimenting with code and seeing it as a tool for both creativity
+        and analysis. I would like to keep exploring ways to make interactive
+        projects that combine data and visual design.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Xavier's Portfolio · <a href="index.html">About Me</a></p>
+  </footer>
+</body>
+</html>
